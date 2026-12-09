@@ -5,7 +5,7 @@ layout: default
 {% for post in site.posts %}
 <article class="entry">
   <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-  <p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
+  <p>{{ post.summary | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
   {% include meta.html post=post %}
 </article>
 {% endfor %}

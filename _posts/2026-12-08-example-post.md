@@ -2,6 +2,7 @@
 layout: post
 title: "Example writeup (delete me)"
 tags: [example]
+summary: A placeholder showing the table of contents, math, code and figures.
 ---
 **Paper:** [title](https://arxiv.org/) · **Authors:** names
 
