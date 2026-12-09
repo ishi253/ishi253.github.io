@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  {% include meta.html post=page %}
+  <details id="toc" hidden><summary>Table of Contents</summary><ul></ul></details>
+  {{ content }}
+  <p class="meta">{% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">#{{ tag }}</a> {% endfor %}</p>
+</article>
+<script>
+  const toc = document.getElementById('toc');
+  document.querySelectorAll('article h2[id], article h3[id]').forEach(h => {
+    const li = document.createElement('li'), a = document.createElement('a');
+    a.href = '#' + h.id; a.textContent = h.textContent;
+    li.className = h.tagName.toLowerCase();
+    li.append(a); toc.querySelector('ul').append(li); toc.hidden = false;
+  });
+</script>

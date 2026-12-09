@@ -1,0 +1,2 @@
+{% assign words = include.post.content | strip_html | number_of_words %}
+<p class="meta">{{ include.post.date | date: "%B %-d, %Y" }} · {{ words | divided_by: 200 | plus: 1 }} min read</p>
