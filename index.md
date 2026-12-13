@@ -1,6 +1,6 @@
 ---
 layout: home
 ---
-# 👋 Hi, I'm Ian
+# Hi, I'm Ian
 
-Notes and writeups on machine learning papers.
+Notes and writeups on anything and everything.
